@@ -1,3 +1,3 @@
 {
-  "install": "npm ci --no-audit --no-fund && (command -v firebase >/dev/null 2>&1 || npm install -g --no-audit --no-fund firebase-tools) && (compgen -G \"${FIREBASE_EMULATORS_PATH:-$HOME/.cache/firebase/emulators}/cloud-firestore-emulator-*.jar\" >/dev/null 2>&1 || firebase setup:emulators:firestore)"
+  "install": "npm ci --no-audit --no-fund && (command -v firebase >/dev/null 2>&1 || npm install -g --no-audit --no-fund firebase-tools) && (compgen -G \"${FIREBASE_EMULATORS_PATH:-$HOME/.cache/firebase/emulators}/cloud-firestore-emulator-*.jar\" >/dev/null 2>&1 || firebase setup:emulators:firestore) && node .agents/setup-firebase-env.mjs"
 }
