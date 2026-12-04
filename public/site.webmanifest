@@ -1,0 +1,17 @@
+{
+  "name": "HelloFirebase — Operations & Notes Workspace",
+  "short_name": "HelloFirebase",
+  "description": "Private operations dashboard and notes workspace with role-based access control powered by Firebase.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4fbf6",
+  "theme_color": "#14323f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
