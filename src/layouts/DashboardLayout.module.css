@@ -12,6 +12,12 @@
   backdrop-filter: blur(8px);
 }
 
+.brandLockup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-7);
+}
+
 .title {
   margin-bottom: 0;
   font-size: var(--text-title-compact);

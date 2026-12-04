@@ -1,6 +1,7 @@
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { getDashboardNavItems, getRouteLabel, ROUTES } from "../access/routes";
 import { useAuth } from "../auth/useAuth";
+import BrandMark from "../components/BrandMark";
 import styles from "./DashboardLayout.module.css";
 
 export default function DashboardLayout() {
@@ -42,9 +43,12 @@ export default function DashboardLayout() {
   return (
     <div className="dashboard-layout-shell">
       <header className={styles.topbar}>
-        <div>
-          <p className="eyebrow">Stage 3 Dashboard</p>
-          <h1 className={styles.title}>Operations workspace</h1>
+        <div className={styles.brandLockup}>
+          <BrandMark size={44} />
+          <div>
+            <p className="eyebrow">HelloFirebase</p>
+            <h1 className={styles.title}>Operations workspace</h1>
+          </div>
         </div>
         <div className={styles.account}>
           <div className={styles.accountCard}>
